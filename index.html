@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Mi sitio web</title>
+</head>
+<body>
+    <h1>Hola mundo</h1>
+
+    <form action="procesar.php" method="post">
+        
+            <label>Nombre:</label><br><br>
+            <input type="text" id="nombre" name="nombre"><br><br>
+    
+        
+            <label>Edad:</label><br><br>
+            <input type="number" id="edad" name="edad"><br><br>
+        
+        <button type="submit">Enviar al Servidor</button>
+    </form>
+
+    <div class="product-card">
+        <div class="image-card" style="background-image: 
+        url(‘gray-benz.webp‘);"></div>
+        <h2>Mercedes Benz C300</h2>
+        <div class="colors">
+            <span class="red-btn">Rojo</span>
+            <span class="gray-btn">Gris</span>
+        </div>
+        <button id="cartButton">Agregar al Carrito </button>
+    </div>
+    
+     <script src="Scripting.JS"></script>
+</body>
+</html>

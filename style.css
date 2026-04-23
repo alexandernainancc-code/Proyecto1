@@ -1,0 +1,21 @@
+body {
+    background-color: #000000;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+}
+
+form {
+    padding: 20px;
+    border: 1px solid #333;
+    border-radius: 8px;
+}
+
+button {
+    background-color: #007bff;
+    padding: 10px 25px;
+    cursor: pointer;
+}
+
+input {
+    background-color: #000000;
+}
